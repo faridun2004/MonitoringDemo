@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/monitoring/" />
+  <Folder Name="/monitoring/grafana/" />
+  <Folder Name="/monitoring/jaeger/" />
+  <Folder Name="/monitoring/prometheus/" />
+  <Folder Name="/monitoring/seq/" />
+  <Folder Name="/Элементы решения/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="Monitoring.OrderService/Monitoring.OrderService.csproj" />
+  <Project Path="Monitoring.Shared/Monitoring.Shared.csproj" />
+  <Project Path="MonitoringDemo/MonitoringDemo.csproj" />
+</Solution>
