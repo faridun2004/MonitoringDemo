@@ -23,7 +23,7 @@ public class CreditService(
             logger.LogInformation(
                 "Credit creation started for user {UserId}",
                 userId);
-            Thread.Sleep(3000);
+            Thread.Sleep(5000);
 
             var isValid = ValidateAmount(amount);
 
@@ -33,7 +33,7 @@ public class CreditService(
                     ActivityStatusCode.Error,
                     "Invalid credit amount");
 
-                metrics.CreditRejected();
+                metrics.CreditRejected("RejectCredit");
 
                 logger.LogWarning(
                     "Invalid credit amount {Amount} for user {UserId}",
@@ -43,7 +43,7 @@ public class CreditService(
                 return "Invalid credit amount";
             }
 
-            metrics.CreditCreated();
+            metrics.CreditCreated("CreateCredit");
 
             logger.LogInformation(
                 "Credit successfully created for user {UserId}",

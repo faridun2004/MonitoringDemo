@@ -2,7 +2,9 @@
   <Folder Name="/monitoring/" />
   <Folder Name="/monitoring/grafana/" />
   <Folder Name="/monitoring/jaeger/" />
-  <Folder Name="/monitoring/prometheus/" />
+  <Folder Name="/monitoring/prometheus/">
+    <File Path="prometheus.yml" />
+  </Folder>
   <Folder Name="/monitoring/seq/" />
   <Folder Name="/Элементы решения/">
     <File Path="docker-compose.yml" />

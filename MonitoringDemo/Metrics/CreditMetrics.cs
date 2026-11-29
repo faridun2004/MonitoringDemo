@@ -36,14 +36,32 @@ namespace MonitoringDemo.Metrics
                 description: "Number of currently active credit operations");
         }
 
-        public void CreditCreated()
+        //public void CreditCreated()
+        //{
+        //    _createdCredits.Add(1);
+        //}
+
+        public void CreditCreated(string operation)
         {
-            _createdCredits.Add(1);
+            _createdCredits.Add(
+                1,
+                new KeyValuePair<string, object?>("operation", operation));
         }
 
-        public void CreditRejected()
+        //similary for danger example, we can add operation name to the rejected credits counter
+
+        //public void CreditCreated(string operation, int userId)
+        //{
+        //    _createdCredits.Add(
+        //         1,
+        //         new KeyValuePair<string, object?>("userId", userId));
+        //}
+
+        public void CreditRejected(string operation)
         {
-            _rejectedCredits.Add(1);
+            _rejectedCredits.Add(
+                1,
+                new KeyValuePair<string, object?>("operation", operation));
         }
 
         public void RecordProcessingDuration(double milliseconds)
